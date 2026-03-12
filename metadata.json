@@ -1,0 +1,5 @@
+{
+  "name": "中文语音合成器",
+  "description": "使用 Gemini 2.5 Flash TTS 模型将中文文本转换为高质量语音。",
+  "requestFramePermissions": []
+}
